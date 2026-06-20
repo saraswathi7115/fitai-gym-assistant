@@ -1,0 +1,9 @@
+node_modules/
+venv/
+__pycache__/
+*.pyc
+.env
+fitai-app/.env
+backend/.env
+fitai.db
+dist/
